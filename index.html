@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Support</title>
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+</head>
+<body>
+
+<h2>Raise Support Ticket</h2>
+
+<form action="https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8&orgId=00Dg5000004uDTM" method="POST">
+
+<input type="hidden" name="orgid" value="00Dg5000004uDTM">
+<input type="hidden" name="retURL" value="https://www.google.com">
+
+<label>Contact Name</label><br>
+<input maxlength="80" name="name" type="text" required><br><br>
+
+<label>Email</label><br>
+<input maxlength="80" name="email" type="email" required><br><br>
+
+<label>Phone</label><br>
+<input maxlength="40" name="phone" type="text"><br><br>
+<label for="image_url">Image URL</label><br>
+<input type="text" name="image_url" placeholder="Paste image link here"><br><br>
+
+<label>Subject</label><br>
+<input maxlength="80" name="subject" type="text" required><br><br>
+<label for="priority">Priority</label><br>
+<select name="priority">
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+</select><br><br>
+
+<label>Description</label><br>
+<textarea name="description" required></textarea><br><br>
+
+<input type="hidden" name="external" value="1">
+
+<button type="submit">Submit Ticket</button>
+
+</form>
+
+</body>
+</html>
